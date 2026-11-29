@@ -18,7 +18,7 @@
   },
   "homepage": "https://github.com/AardWolf/mystery-gifter#readme",
   "dependencies": {
-    "csv-parse": "^5.3.2",
+    "csv-parse": "^7.0.3",
     "discord.js": "^14.14.1"
   },
   "devDependencies": {
